@@ -8,7 +8,7 @@ I read codebases, build demos, write docs, and stay with developers until they s
 ## What I'm building
 
 - 🦀 **[kiki](https://github.com/Vanshika-Rana/kiki)** is a tiny pixel crab who explains your Rust compiler errors in plain English. A terminal tool built with ratatui and clap while I learn Rust in public. Try it: `cargo install kiki-crab`
-- 
+  
 ## Writing
 
 - [Context Engineering Is What You're Actually Doing](https://www.braingrid.ai/blog/context-engineering) (BrainGrid)
